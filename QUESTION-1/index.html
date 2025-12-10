@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Responsive Grid with Gradient</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background: linear-gradient(to right, #e3f2fd, #fce4ec);
+        }
+
+        .content-box {
+            background: #ffffff;
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            font-weight: 600;
+        }
+
+        img {
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container my-5 content-box">
+
+    <h2 class="text-center mb-4">Responsive Bootstrap Grid</h2>
+
+    <!-- ROW 1 -->
+    <div class="row align-items-center mb-4">
+
+        <div class="col-12 col-md-6 mb-3 mb-md-0">
+                <img src="https://assets.bitdegree.org/online-learning-platforms/storage/media/2018/08/what-is-a-web-developer.jpg"
+                 class="img-fluid"
+                 alt="Web Development">
+        </div>
+
+        <div class="col-12 col-md-6">
+            <h4>Web Development</h4>
+            <p>
+                Web development involves building responsive websites using
+                HTML, CSS and Bootstrap grid system.
+            </p>
+        </div>
+
+    </div>
+
+    <!-- ROW 2 (OFFSET) -->
+    <div class="row align-items-center mb-4">
+
+        <div class="col-12 col-md-4 offset-md-2 mb-3 mb-md-0">
+            <img src="https://mishpacha.com/wp-content/uploads/2022/07/So-You-Want-to-Be-a%E2%80%A6-Web-Developer-R.jpg"
+                 class="img-fluid"
+                 alt="Bootstrap Grid">
+        </div>
+
+        <div class="col-12 col-md-4">
+            <h4>Bootstrap Grid System</h4>
+            <p>
+                Bootstrap grid system uses rows and columns.
+                Offset property creates spacing before columns on larger screens.
+            </p>
+        </div>
+
+    </div>
+
+    <!-- ROW 3 -->
+    <div class="row text-center">
+
+        <div class="col-6 col-md-3 mb-3">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg"
+                 class="img-fluid mb-2"
+                 alt="HTML">
+            <p>HTML</p>
+        </div>
+
+        <div class="col-6 col-md-3 mb-3">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/CSS3_logo_and_wordmark.svg"
+                 class="img-fluid mb-2"
+                 alt="CSS">
+            <p>CSS</p>
+        </div>
+        <div class="col-6 col-md-3 mb-3">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/b/b2/Bootstrap_logo.svg"
+                 class="img-fluid mb-2"
+                 alt="Bootstrap">
+            <p>Bootstrap</p>
+        </div>
+
+        <div class="col-6 col-md-3 mb-3">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png"
+                 class="img-fluid mb-2"
+                 alt="JavaScript">
+            <p>JavaScript</p>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
